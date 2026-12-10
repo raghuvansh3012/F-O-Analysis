@@ -1534,3 +1534,15 @@
 2026-12-09 00:48:28,357 | INFO     |   [DONE] Date Range: 2026-11-24 to 2026-12-09: 1 new, 10 skipped, 1 holidays, 0 failed
 2026-12-09 00:48:28,357 | INFO     |   [ORGANIZE] Creating expiry-cycle folders...
 2026-12-09 00:48:28,371 | INFO     |   [SAVED] 1 new option chain files in option_chain_data/
+2026-12-10 05:04:08,752 | INFO     | Auto mode: Current expiry cycle = Dec Series (24 Nov - 29 Dec)
+2026-12-10 05:04:08,752 | INFO     | Auto mode: Downloading from 2026-11-24
+2026-12-10 05:04:08,752 | INFO     | Establishing NSE session (getting cookies)...
+2026-12-10 05:04:08,856 | WARNING  | NSE homepage returned status 403, proceeding anyway...
+2026-12-10 05:04:09,858 | INFO     | 
+2026-12-10 05:04:09,858 | INFO     | =================================================================
+2026-12-10 05:04:09,858 | INFO     |   [RUN] Date Range: 2026-11-24 to 2026-12-10
+2026-12-10 05:04:09,858 | INFO     |   [INFO] 13 potential trading days
+2026-12-10 05:04:09,858 | INFO     | =================================================================
+2026-12-10 05:04:20,878 | INFO     |   [DONE] Date Range: 2026-11-24 to 2026-12-10: 1 new, 11 skipped, 1 holidays, 0 failed
+2026-12-10 05:04:20,878 | INFO     |   [ORGANIZE] Creating expiry-cycle folders...
+2026-12-10 05:04:20,890 | INFO     |   [SAVED] 1 new option chain files in option_chain_data/
