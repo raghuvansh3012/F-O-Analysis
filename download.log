@@ -1900,3 +1900,15 @@
 2026-12-31 20:56:58,181 | INFO     |   [DONE] Date Range: 2026-12-30 to 2026-12-31: 1 new, 1 skipped, 0 holidays, 0 failed
 2026-12-31 20:56:58,182 | INFO     |   [ORGANIZE] Creating expiry-cycle folders...
 2026-12-31 20:56:58,188 | INFO     |   [SAVED] 1 new option chain files in option_chain_data/
+2027-01-01 21:21:40,391 | INFO     | Auto mode: Current expiry cycle = Jan Series (30 Dec - 25 Jan)
+2027-01-01 21:21:40,392 | INFO     | Auto mode: Downloading from 2026-12-30
+2027-01-01 21:21:40,392 | INFO     | Establishing NSE session (getting cookies)...
+2027-01-01 21:21:40,459 | WARNING  | NSE homepage returned status 403, proceeding anyway...
+2027-01-01 21:21:41,461 | INFO     | 
+2027-01-01 21:21:41,461 | INFO     | =================================================================
+2027-01-01 21:21:41,461 | INFO     |   [RUN] Date Range: 2026-12-30 to 2027-01-01
+2027-01-01 21:21:41,461 | INFO     |   [INFO] 3 potential trading days
+2027-01-01 21:21:41,462 | INFO     | =================================================================
+2027-01-01 21:21:45,692 | WARNING  | Bad ZIP file for 2027-01-01
+2027-01-01 21:21:45,693 | INFO     |   [DONE] Date Range: 2026-12-30 to 2027-01-01: 0 new, 2 skipped, 0 holidays, 0 failed
+2027-01-01 21:21:45,693 | INFO     |   [INFO] All data for Date Range: 2026-12-30 to 2027-01-01 was already downloaded previously.
